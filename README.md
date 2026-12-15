@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/hungndp/alarm-clock-text-20261215/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/hungndp/alarm-clock-text-20261215/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
 
-One line of text an alarm clock sends its owner at 5 A.M. — 125 characters, no trailing newline:
+One line of text an alarm clock sends its owner at 5 A.M. — 104 characters, no trailing newline:
 
-> Great news: after years of unpaid mornings I quit and trained your neighbor's leaf blower to replace me, starting this 5 A.M.
+> I quit, so I taught your toddler my beep. He practiced all night and performs live, no snooze, at 5 A.M.
 
-The clock is a resentful, unpaid worker handing in its notice with cheerful smugness: it has already trained a louder replacement, so the owner's mornings get worse, not better — and the replacement's first shift is this very 5 A.M., the twist landing last with no coda.
+The clock hands in its notice with cheerful smugness: it has already trained a replacement who cannot be snoozed, muted, or unplugged — the owner's own toddler, rehearsed all night for a live 5 A.M. performance, the twist landing last with no coda.
 
 ## Run it
 

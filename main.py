@@ -4,14 +4,15 @@
 import os
 
 SETUP = (
-    "Great news: after years of unpaid mornings I quit and trained "
-    "your neighbor's leaf blower to replace me, "
+    "I quit, so I taught your toddler my beep. "
+    "He practiced all night and performs live, no snooze, "
 )
-PUNCH = "starting this 5 A.M."
+PUNCH = "at 5 A.M."
 MAX_CHARS = 140
 
 
 def build_line():
+    """Assemble the single entry line from its setup and punchline."""
     return SETUP + PUNCH
 
 
